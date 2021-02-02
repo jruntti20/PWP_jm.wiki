@@ -139,7 +139,9 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: *Write here your text and draw the diagram*
+:pencil2: API permits project managers to add/edit projects and project members to see information about their projects. Each project contains: project phases, members, cost management, schedule, resources and tasks. Users can see their ongoing projects and tasks/schedule in a given project. 
+
+Relations between consepts mentioned is shown in the diagram below. 
 
 [[https://github.com/jruntti20/PWP_jm/blob/master/images_folder/diagram.png|alt=diagram]]
 
