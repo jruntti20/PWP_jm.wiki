@@ -182,8 +182,8 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 
 
-:pencil2: *Write here your text*
-
+:pencil2:
+The API would be used by for example a project manager and a worker. Project manager would create the project and manage all the resources and workflow/scheduling. Workers would use this to check on their project and their tasks/schedule. Project manager client would provide the ability to add projects and edit existing projects. They can see all their projects and have the ability to control members, schedules, phases and manage resources. User client can see their projects and their tasks on the project. 
 
 
 ## Related work
