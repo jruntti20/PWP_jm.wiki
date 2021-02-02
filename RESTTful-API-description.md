@@ -91,7 +91,7 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 ---
 
-:pencil2: *Write here your description*
+:pencil2: Project management API to control projects in real time. It provides the possibility to add new projects, edit existing projects, control the project flow, control the usage of available resources and scheduling and control the costs. Users with project manager credentials can add projects and edit/delete their own projects or project members. Users with certain project credentials can only see information about their own projects.
 
 ## Main concepts and relations
 ---
