@@ -141,6 +141,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 :pencil2: *Write here your text and draw the diagram*
 
+[[https://github.com/jruntti20/PWP_jm/blob/master/images_folder/diagram.png|alt=diagram]]
 
 ## API uses
 ---
