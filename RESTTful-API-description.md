@@ -225,7 +225,7 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 
-:pencil2: *Write here your text*
+:pencil2: [Easy Project REST API ](https://easyproject.docs.apiary.io/#introduction/logging-in) is a similar API to be designed. It is CRUD REST type API and can be used with other project management interfaces such as JIRA and Microsoft Project. The API enables basic operations (create, update, delete) as specified in their documentation. It has the same functionalities as API to be designed in this project.
 
 
 
