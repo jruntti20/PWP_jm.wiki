@@ -140,25 +140,6 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 :pencil2: *Write here your text and draw the diagram*
-```mermaid
-graph TD
-id1[Project management API]
-id1 --> id3[Project]
-id3 --> id4[Phases]
-id3 --> id5[Members]
-id3 --> id6[Management]
-id6 --> id7[Costs]
-id3 --> id8[Scheduling]
-id6 --> id9[Resources]
-id6 --> id10[Tasks]
-
-id1 --> id2[User]
-id2 --> id11[User id]
-id2 --> id12[User type]
-
-id11 -.- id5
-id12 -.- id5
-```
 
 
 ## API uses
