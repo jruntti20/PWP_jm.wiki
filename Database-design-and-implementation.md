@@ -107,8 +107,6 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 ---
 
-:pencil2: *The table can have the following structure*
-
 Table: tasks
 
 _This table includes all the task linked to certain projects. A team is assigned to every task._
