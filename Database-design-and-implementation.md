@@ -109,7 +109,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 :pencil2: *The table can have the following structure*
 
-Table: Task
+Table: tasks
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|int|||unique| teams.task_id|
@@ -122,14 +122,29 @@ Table: Task
 |task_start|datetime|earlier than "task_end datetime"||default: today||
 |task_end|datetime|||default: today||
 |status|text|||||
-:pencil2: *Do not forget to include a diagram presenting the relations*
 
-Table: Teams
+Table: teams
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|task_id|int||id of the task team assigned to||tasks.id|
+|member_id|int||id of the member assignet to team||members.id|
+
+Table: members
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|int||id of the task team assigned to|unique|hours.embloyee_id|
+|name|text||name of the member|unique||
+|hourly_cost|float8|greater than zero|hourly cost of the memember|||
+
+Table: hours
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|int|||unique||
 |task_id|int||||tasks.id|
-
-
+|project_id|int||||project.id|
+|employee_id|int||||members.id|
+|date|datetime|||default: today||
+|time|float8|greater than zero|Time used to certain task|||
 ## Database implementation
 ---
 <details>
