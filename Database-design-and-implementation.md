@@ -110,43 +110,60 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 :pencil2: *The table can have the following structure*
 
 Table: tasks
+
+_This table includes all the task linked to certain projects. A team is assigned to every task._
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|int|||unique| teams.task_id|
+|id|int|||Primary key| teams.task_id|
 |phase_id|int||||phase.id| 
 |project_id|int||||project.id| 
 |task_name|text||Task name|unique||
 |task_phase|text|||default: not started||
-|task_total_hours|float8|greater than zero|Total hours used to the task|||
-|task_total_cost|float8|greater than zero|Total cost of the task|||
-|task_start|datetime|earlier than "task_end datetime"||default: today||
-|task_end|datetime|||default: today||
-|status|text|||||
+|task_total_hours|float8|>= 0|Total hours used to the task|||
+|task_total_cost|float8|>= 0|Total cost of the task|||
+|task_start|datetime|||default: today||
+|task_end|datetime|>= task_start||default: today||
+|status|text|"not started", "started", "finished"||||
 
 Table: teams
+
+_This table links team of members to certain tasks._
+
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |task_id|int||id of the task team assigned to||tasks.id|
-|member_id|int||id of the member assignet to team||members.id|
+|member_id|int||id of the member assigned to team||members.id|
 
 Table: members
+
+_This table includes all members and information about tasks they are assigned to_
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|int||id of the task team assigned to|unique|hours.embloyee_id|
+|id|int||id of the task team assigned to|unique|hours.employee_id|
 |name|text||name of the member|unique||
-|hourly_cost|float8|greater than zero|hourly cost of the memember|||
+|hourly_cost|float8|>=0|hourly cost of the member|||
 
 Table: hours
+
+_This table includes information about hours used to tasks and projects_
+
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|int|||unique||
+|id|int|||primary key||
 |task_id|int||||tasks.id|
 |project_id|int||||project.id|
 |employee_id|int||||members.id|
 |date|datetime|||default: today||
-|time|float8|greater than zero|Time used to certain task|||
+|time|float8|>=0|Time used to certain task|||
 
-Table: Project
+Table: project
+
+_This table includes all projects._
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|int||project id|primary|tasks.project_id, costs.project.id, phase.project_id, hours.project_id|
@@ -160,7 +177,10 @@ Table: Project
 |project_manager_id|int||id of the project manager||members.id| 
 |status|text|"not started", "started", "finished"|describes the phase of the project|default="not started"|| 
 
-Table: Phase
+Table: phase
+
+_This table includes phases and deadlines of the projects and tasks._
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|int|||primary key|costs.phase_id,tasks.phase_id|
@@ -169,7 +189,10 @@ Table: Phase
 |status|text|"not started", "started", "finished"|what is the status of the phase|default="not started"||
 |project_id|int||id of the project||project.id|
 
-Table: Cost
+Table: cost
+
+_This table includes information about the costs of the projects._
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|int||id of the cost|primary key||
@@ -182,6 +205,7 @@ Table: Cost
 |total_cost|float|>= 0|quantity * hourly price|||
 
 Database diagram
+
 
 [[https://github.com/jruntti20/PWP_jm/blob/master/images_folder/database_design.PNG|alt=database design]]
 
