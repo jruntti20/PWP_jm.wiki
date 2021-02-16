@@ -109,14 +109,26 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 :pencil2: *The table can have the following structure*
 
+Table: Task
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
-
+|id|int|||unique| teams.task_id|
+|phase_id|int||||phase.id| 
+|project_id|int||||project.id| 
+|task_name|text||Task name|unique||
+|task_phase|text|||default: not started||
+|task_total_hours|float8|greater than zero|Total hours used to the task|||
+|task_total_cost|float8|greater than zero|Total cost of the task|||
+|task_start|datetime|earlier than "task_end datetime"||default: today||
+|task_end|datetime|||default: today||
+|status|text|||||
 :pencil2: *Do not forget to include a diagram presenting the relations*
+
+Table: Teams
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|task_id|int||||tasks.id|
+
 
 ## Database implementation
 ---
