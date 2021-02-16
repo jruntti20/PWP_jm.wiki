@@ -126,7 +126,7 @@ _This table includes all the task linked to certain projects. A team is assigned
 
 Table: teams
 
-_This table links team of members to certain tasks._
+_This table links a team to a certain tasks._
 
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
