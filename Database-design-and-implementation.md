@@ -113,10 +113,10 @@ _This table includes all the task linked to certain projects. A team is assigned
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|int|||Primary key| teams.task_id|
+|id|int|||primary key| teams.task_id|
 |phase_id|int||||phase.id| 
 |project_id|int||||project.id| 
-|task_name|text||Task name|unique||
+|task_name|text|||unique||
 |task_phase|text|||default: not started||
 |task_total_hours|float8|>= 0|Total hours used to the task|||
 |task_total_cost|float8|>= 0|Total cost of the task|||
