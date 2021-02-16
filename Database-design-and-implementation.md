@@ -180,6 +180,11 @@ Table: Cost
 |hourly_price|float|>= 0|describes the hourly price for this cost|||
 |quantity|float|>= 0|how many hours for this cost|||
 |total_cost|float|>= 0|quantity * hourly price|||
+
+Database diagram
+
+[[https://github.com/jruntti20/PWP_jm/blob/master/images_folder/database_design.PNG|alt=database design]]
+
 ## Database implementation
 ---
 <details>
