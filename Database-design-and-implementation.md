@@ -140,7 +140,7 @@ _This table includes all members and information about tasks they are assigned t
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|int||id of the task team assigned to|unique|hours.employee_id|
+|id|int||id of the task team assigned to||hours.employee_id|
 |name|text||name of the member|unique||
 |hourly_cost|float8|>=0|hourly cost of the member|||
 
