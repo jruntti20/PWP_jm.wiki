@@ -131,8 +131,8 @@ _This table links a team to a certain tasks._
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|task_id|int||id of the task team assigned to||tasks.id|
-|member_id|int||id of the member assigned to team||members.id|
+|task_id|int||||tasks.id|
+|member_id|int||||members.id|
 
 Table: members
 
@@ -140,7 +140,7 @@ _This table includes all members and information about tasks they are assigned t
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|int||id of the task team assigned to||hours.employee_id|
+|id|int||||hours.employee_id|
 |name|text||name of the member|unique||
 |hourly_cost|float8|>=0|hourly cost of the member|||
 
