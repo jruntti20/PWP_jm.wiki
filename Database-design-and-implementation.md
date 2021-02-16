@@ -136,7 +136,7 @@ _This table links a team to a certain tasks._
 
 Table: members
 
-_This table includes all members and information about tasks they are assigned to_
+_This table includes all members and information about tasks they are assigned to._
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -146,7 +146,7 @@ _This table includes all members and information about tasks they are assigned t
 
 Table: hours
 
-_This table includes information about hours used to tasks and projects_
+_This table includes information about hours used to tasks and projects._
 
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
