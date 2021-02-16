@@ -145,6 +145,41 @@ Table: hours
 |employee_id|int||||members.id|
 |date|datetime|||default: today||
 |time|float8|greater than zero|Time used to certain task|||
+
+Table: Project
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|int||project id|primary|tasks.project_id, costs.project.id, phase.project_id, hours.project_id|
+|name|text|not null|name of the project|unique|| 
+|start|datetime||start date of the project|default=today|| 
+|end|datetime|>= start|end date of the project||| 
+|budget|float|>= 0|budget reserved for the project||| 
+|avg_hourly_cost|float|>= 0|how much it costs on average per every hour||| 
+|total_hours|float|>= 0|total hours needed for the project|||
+|total_costs|float|>= 0|total costs of the project|||  
+|project_manager_id|int||id of the project manager||members.id| 
+|status|text|"not started", "started", "finished"|describes the phase of the project|default="not started"|| 
+
+Table: Phase
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|int|||primary key|costs.phase_id,tasks.phase_id|
+|name|text||describes which phase is it|||
+|deadline|datetime|>= today|what is the deadline for the phase|||
+|status|text|"not started", "started", "finished"|what is the status of the phase|default="not started"||
+|project_id|int||id of the project||project.id|
+
+Table: Cost
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|int||id of the cost|primary key||
+|project_id|int||id of the project||project.id|
+|phase_id|int||id of the phase||phase.id|
+|name|text||name of the cost|||
+|description|text||describe what is the cost|||
+|hourly_price|float|>= 0|describes the hourly price for this cost|||
+|quantity|float|>= 0|how many hours for this cost|||
+|total_cost|float|>= 0|quantity * hourly price|||
 ## Database implementation
 ---
 <details>
