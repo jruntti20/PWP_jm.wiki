@@ -341,5 +341,5 @@ In this section you can get a maximum of <strong>2.5</strong> points.
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Database implementation and testing|jruntti|6| 
-|Database implementation and testing|vahonen|8| 
+|Database implementation and testing|vahonen|12| 
 |Database implementation and testing|jvuorinen|8|  
