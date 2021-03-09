@@ -342,4 +342,4 @@ In this section you can get a maximum of <strong>2.5</strong> points.
 |:------: |:----------:|:----------------:|
 |Database implementation and testing|jruntti|10| 
 |Database implementation and testing|vahonen|12| 
-|Database implementation and testing|jvuorinen|8|  
+|Database implementation and testing|jvuorinen|10|  
