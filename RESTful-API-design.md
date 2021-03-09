@@ -1,3 +1,4 @@
+
 # Important information for Deadline 3
 
 
@@ -117,8 +118,16 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
-|Resource Name 1       |              |                      |
-|Resource Name 2       |              |                      |
+|All projects	|/api/projects/|All projects|
+|Specific project	|/api/projects/{project}/|Specific project|
+|Project tasks       |/api/projects/{project}/tasks/|All tasks of specific project|
+|Specific task       |/api/projects/{project}/tasks/{task}/|Specific task of a project|
+|Project phase	|/api/projects/{project}/phase/|Phase of the specific project|
+|Task phase	|/api/projects/{project}/tasks/{task}/phase/|Phase of specific task|
+|All members	|/api/members/|All members|
+|Member	|/api/members/{member}|Member|
+|Task members|/api/projects/{project}/tasks/{task}/members/|All members of a specific task|
+|Project members|/api/projects/{project}/members/|All members of a specific project|
 
 
 :pencil2: *Draw here your state machine diagram*
@@ -163,11 +172,16 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
+|All projects|x|||x|| 
+|Specific project|x|x|x||x|  
+|Project tasks|x|||x||  
+|Specific task|x|x|x||x| 
+|Project phase|x||x|||  
+|Task phase|x||x|||
+|All members|x|||x||
+|Task members|x|x|x|x|x|
+|Project members|x||||
+|Member|x|x|x||x|
 
 
 
@@ -243,7 +257,7 @@ You can get a maximum of 13.75 points in this section:
 
 
 :pencil2: <strong>Include here the link to the hypermedia API documentation </strong>
-
+https://projectmanagementapi3.docs.apiary.io/#
 
 
 ## REST conformance
