@@ -232,8 +232,6 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Api description|jruntti|6| 
+|Api description|vahonen|6| 
+|Api description|jvuorinen|6| 
