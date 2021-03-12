@@ -172,10 +172,10 @@ ___
 |All projects|x|||x|| 
 |Specific project|x|x|||x|  
 |Project tasks|x|||x||  
-|Specific task|x|x|x||x| 
+|Specific task|x|x|||x| 
 |Project phase|x||x|||  
 |All members|x|||x||
-|Member|x||x|x|x|
+|Member|x||x||x|
 
 
 
