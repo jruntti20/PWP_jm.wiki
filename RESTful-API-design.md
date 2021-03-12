@@ -120,8 +120,8 @@ You can get a maximum of 2.5 points after completing this section.
 |:-------------------: |:------------:|:--------------------:|
 |All projects	|/api/projects/|All projects|
 |Specific project	|/api/projects/{project}/|Specific project|
-|Project tasks       |/api/projects/{project}/tasks/|All tasks of specific project|
-|Specific task       |/api/projects/{project}/tasks/{task}/|Specific task of a project|
+|Project tasks       |/api/projects/{project}/phases/{phase}/tasks/|All tasks of specific project|
+|Specific task       |/api/projects/{project}/phases/{phase}/tasks/{task}/|Specific task of a project|
 |Project phase	|/api/projects/{project}/phase/|Phase of the specific project|
 |All members	|/api/members/|All members|
 |Member	|/api/members/{member}|Member|
