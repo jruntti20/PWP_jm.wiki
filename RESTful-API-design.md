@@ -302,20 +302,27 @@ You can get a maximum of 8.0 points in this section:
 
 <strong>Addressability</strong>
 
+* All the resources have own URI which can be copied, pasted and distributed. 
+* Resources have been named informatively.
 
+<strong>Uniform interface</strong>
 
-<strong>Uniform interface</strong> 
+* API uses HTTP methods GET, PUT, PATCH, POST and DELETE.
 
 <strong>Connectedness</strong>
 
+* Needed relations are linked to each other
+
 <strong>Statlessness</strong>
+
+* Client requests are independent
+* Server handles requests independent, application state is not stored.
 
 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|API Design|jvuorinen|| 
+|API Design|jruntti||
+|API Design|vahonen||  
