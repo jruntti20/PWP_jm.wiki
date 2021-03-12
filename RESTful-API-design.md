@@ -170,12 +170,12 @@ ___
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
 |All projects|x|||x|| 
-|Specific project|x|x|x||x|  
+|Specific project|x|x|||x|  
 |Project tasks|x|||x||  
 |Specific task|x|x|x||x| 
 |Project phase|x||x|||  
 |All members|x|||x||
-|Member|x|x|x||x|
+|Member|x||x|x|x|
 
 
 
@@ -300,7 +300,15 @@ You can get a maximum of 8.0 points in this section:
 
 
 
-:pencil2: *Write here your text*
+<strong>Addressability</strong>
+
+
+
+<strong>Uniform interface</strong> 
+
+<strong>Connectedness</strong>
+
+<strong>Statlessness</strong>
 
 
 
