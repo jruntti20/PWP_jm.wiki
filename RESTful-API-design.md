@@ -177,6 +177,53 @@ ___
 |All members|x|||x||
 |Member|x||x||x|
 
+ All projects [GET]
+ - gets a list of all project registered to the API
+ - gets a link relation to adding a project
+ 
+ All projects [POST]
+ - adds new project to the API
+ - returns 409 if project already exists
+
+Specific project [GET]
+- gets requested project
+- gets link relation to changing and deleting the project
+
+Specific project [PUT]
+ - edits the project
+
+Specific project [DELETE]
+- deletes the project
+
+Spesifick task [GET]
+- gets requested task
+- gets link relation to changint and deleting the project
+
+Project phase [GET]
+- gets phase of a certain project
+- gets link relation to changing the phase of the project
+
+Project phase [PATCH]
+- changes the phase of a certain project
+
+All members [GET]
+ - gets a list of all members registered to the API
+ - gets a list of members registered in a certain project
+ - gets a list of members registered in a certain task
+ - gets a link relation to adding, editing and deleting
+
+All members [POST]
+ - adds new member to the API
+ - returns 409 if project already exists
+
+Member[GET]
+- gets a certain member
+
+Member[PATCH]
+- edits a certain member
+
+Member [DELETE]
+- deletes a certain member
 
 
 ## API design
