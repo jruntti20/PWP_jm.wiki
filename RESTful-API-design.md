@@ -123,12 +123,8 @@ You can get a maximum of 2.5 points after completing this section.
 |Project tasks       |/api/projects/{project}/tasks/|All tasks of specific project|
 |Specific task       |/api/projects/{project}/tasks/{task}/|Specific task of a project|
 |Project phase	|/api/projects/{project}/phase/|Phase of the specific project|
-|Task phase	|/api/projects/{project}/tasks/{task}/phase/|Phase of specific task|
 |All members	|/api/members/|All members|
 |Member	|/api/members/{member}|Member|
-|Task members|/api/projects/{project}/tasks/{task}/members/|All members of a specific task|
-|Project members|/api/projects/{project}/members/|All members of a specific project|
-
 
 :pencil2: *Draw here your state machine diagram*
 ![State machine](https://github.com/jruntti20/PWP_jm/blob/master/images_folder/state_diagram.png)
@@ -178,10 +174,7 @@ ___
 |Project tasks|x|||x||  
 |Specific task|x|x|x||x| 
 |Project phase|x||x|||  
-|Task phase|x||x|||
 |All members|x|||x||
-|Task members|x|x|x|x|x|
-|Project members|x||||
 |Member|x|x|x||x|
 
 
