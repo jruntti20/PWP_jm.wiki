@@ -125,7 +125,7 @@ You can get a maximum of 2.5 points after completing this section.
 |Phase	|/api/projects/{project}/phase/|Phase of the specific project|
 |Members	|/api/members/|All members|
 |Member	|/api/members/{member}|Member|
-|Project members	|/api/projects/{project}/members/|Members if a certain project|
+|Project members	|/api/projects/{project}/members/|Members of a certain project|
 |Task members	|/api/projects/{project}/phases/{phase}/tasks/{task}/members/|Members of a certain task|
 
 :pencil2: *Draw here your state machine diagram*
@@ -172,19 +172,21 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|All projects|x|||x|| 
-|Specific project|x|x|||x|  
-|Project tasks|x|||x||  
-|Specific task|x|x|||x| 
-|Project phase|x||x|||  
-|All members|x|||x||
+|Projects|x|||x|| 
+|Project|x|x|||x|  
+|Tasks|x|||x||  
+|Task|x|x|||x| 
+|Phase|x||x|||  
+|Members|x|||x||
 |Member|x||x||x|
+|Project members|x|||x|x|
+|Task members|x|||x|x|
 
- All projects [GET]
+ Projects [GET]
  - gets a list of all project registered to the API
  - gets a link relation to adding a project
  
- All projects [POST]
+Projects [POST]
  - adds new project to the API
  - returns 409 if project already exists
 
