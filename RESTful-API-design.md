@@ -190,34 +190,45 @@ Projects [POST]
  - adds new project to the API
  - returns 409 if project already exists
 
-Specific project [GET]
-- gets requested project
-- gets link relation to changing and deleting the project
+Project [GET]
+- gets the body and the title of a specific project
 
-Specific project [PUT]
+Project [PUT]
  - edits the project
 
-Specific project [DELETE]
+Project [DELETE]
 - deletes the project
 
-Spesifick task [GET]
-- gets requested task
-- gets link relation to changint and deleting the project
+Tasks[GET]
+ - gets a list of all task related to a certain phase of a specific project
+ - gets a link relation to adding a tasks
 
-Project phase [GET]
+Tasks[POST]
+ - adds new project to the phase of a project
+ - returns 409 if task already exists
+
+Task [GET]
+- gets the body and the title of a specific task
+
+Task[PUT]
+- edits the task
+
+Task[DELETE]
+- deletes the task
+
+Phase [GET]
 - gets phase of a certain project
 - gets link relation to changing the phase of the project
 
-Project phase [PATCH]
+Phase [PATCH]
 - changes the phase of a certain project
 
-All members [GET]
+Members [GET]
  - gets a list of all members registered to the API
- - gets a list of members registered in a certain project
  - gets a list of members registered in a certain task
  - gets a link relation to adding, editing and deleting
 
-All members [POST]
+Members [POST]
  - adds new member to the API
  - returns 409 if project already exists
 
@@ -230,6 +241,27 @@ Member[PATCH]
 Member [DELETE]
 - deletes a certain member
 
+Project members[GET]
+- gets a list of members registered in a certain project
+- gets a link relation to adding, editing and deleting
+
+Project members[POST]
+- adds new member to a project
+- returns 409 if the member already exists in the project
+
+Project members[DELETE]
+- deletes member from a specific project
+
+Task members[GET]
+- gets a list of members registered in a certain task
+- gets a link relation to adding, editing and deleting
+
+Task members[POST]
+- adds new member to a specific task
+- returns 409 if the member already exists in the task
+
+Task members[DELETE]
+- deletes member from a specific task
 
 ## API design
 
