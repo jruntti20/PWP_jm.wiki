@@ -118,14 +118,15 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
-|All projects	|/api/projects/|All projects|
-|Specific project	|/api/projects/{project}/|Specific project|
-|Project tasks       |/api/projects/{project}/phases/{phase}/tasks/|All tasks of specific project|
-|Specific task       |/api/projects/{project}/phases/{phase}/tasks/{task}/|Specific task of a project|
-|Project phase	|/api/projects/{project}/phase/|Phase of the specific project|
-|All members	|/api/members/|All members|
+|Projects	|/api/projects/|All projects|
+|Project	|/api/projects/{project}/|Specific project|
+|Tasks      |/api/projects/{project}/phases/{phase}/tasks/|All tasks of specific project|
+|Task       |/api/projects/{project}/phases/{phase}/tasks/{task}/|Specific task of a project|
+|Phase	|/api/projects/{project}/phase/|Phase of the specific project|
+|Members	|/api/members/|All members|
 |Member	|/api/members/{member}|Member|
-
+|Project members	|/api/projects/{project}/members/|Members if a certain project|
+|Task members	|/api/projects/{project}/phases/{phase}/tasks/{task}/members/|Members of a certain task|
 :pencil2: *Draw here your state machine diagram*
 ![State machine](https://github.com/jruntti20/PWP_jm/blob/master/images_folder/state_diagram_24_3.png)
 
