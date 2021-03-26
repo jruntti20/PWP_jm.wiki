@@ -200,11 +200,11 @@ Project [DELETE]
 - deletes the project
 
 Tasks[GET]
- - gets a list of all task related to a certain phase of a specific project
- - gets a link relation to adding a tasks
+ - gets a list of all tasks related to a certain phase of a specific project
+ - gets a link relation to adding a task
 
 Tasks[POST]
- - adds new project to the phase of a project
+ - adds new task to the phase of a project
  - returns 409 if task already exists
 
 Task [GET]
