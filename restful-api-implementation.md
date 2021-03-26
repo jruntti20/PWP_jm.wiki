@@ -72,9 +72,17 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 ---
 
-
-
-:pencil2: *Write here your text*
+|         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
+|:------: |:------:|:-----:|:-------:|:------:|:--------:|
+|Projects|x|||x|| 
+|Project|x|x|||x|  
+|Tasks|x|||x||  
+|Task|x|x|||x| 
+|Phase|x||x|||  
+|Members|x|||x||
+|Member|x||x||x|
+|Project members|x|||x|x|
+|Task members|x|||x|x|
 
 
 
