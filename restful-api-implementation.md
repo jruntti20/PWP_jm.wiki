@@ -78,9 +78,9 @@ A list of all implemented resources. Consider that not all resources that you ha
 |Project|x|x|||x|  
 |Tasks|x|||x||  
 |Task|x|x|||x| 
-|Phase|x||x|||  
+|Phase|x|x||||  
 |Members|x|||x||
-|Member|x||x||x|
+|Member|x|x|||x|
 |Project members|x|||x|x|
 |Task members|x|||x|x|
 
