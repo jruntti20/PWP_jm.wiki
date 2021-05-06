@@ -152,11 +152,11 @@ You can get a maximum of 1.5 points in this section:
 </details>
 
 ---
-Design of the clients front page
+###Design of the clients front page
 
 [[https://github.com/jruntti20/PWP_jm/blob/master/images_folder/GUI_design1.PNG|alt=Front page]]
 
-Design of the clients project editing page
+###Design of the clients project editing page
 
 [[https://github.com/jruntti20/PWP_jm/blob/master/images_folder/GUI_design2.PNG|alt=Project editing page]]
 
@@ -194,8 +194,11 @@ Draw the screen workflow of your client (which are the possible screens that you
 </details>
 
 ---
+###Clients screen flow
 
 [[https://github.com/jruntti20/PWP_jm/blob/master/images_folder/GUI_design3.PNG|alt=Project editing page]]
+
+Designed client has only two possible screens. From the front page you can access to the project editing page by clicking the "Show" -pushbutton.
 
 ## Client implementation
 
