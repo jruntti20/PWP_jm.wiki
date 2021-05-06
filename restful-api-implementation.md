@@ -209,9 +209,9 @@ In this section you can get a maximum of <strong>12</strong> points:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+|Members classes|Jere Vuorinen|20| 
+|Project classes|Valtteri Ahonen|20| 
+|Task and Phase classes|Juha-Matti runtti|20| 
 |||| 
 
 
