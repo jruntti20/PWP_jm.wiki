@@ -125,9 +125,10 @@ Discuss in this section the things that you would have done differently if you s
 
 ---
 
-
-
-:pencil2: *Write here your text*
+* Early desigg of the project had too many resources. This meant a bit of extra work in the
+ past stages of the project
+* Design of the API is very important
+* Doing the cource exercises at the same pace as project would've help the design and implementation of the software
 
 
 
@@ -164,9 +165,9 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-
-
-:pencil2: *Write here your text*
+* Understanding the meaning of the API blueprint before the implementation was hard
+* Database implementation was not as hard as expected
+* Implementation of the API-client interface took a lot of effort
 
 
 
@@ -204,7 +205,9 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+* Lovelace environment allows learning at ones own pace, which is good
+* Work load of the course is pretty big compared to other 5 ECTs courses
+* 6 deliverables option distributes work load well 
 
 
 ## Resources allocation
