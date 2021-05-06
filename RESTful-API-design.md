@@ -407,6 +407,6 @@ You can get a maximum of 8.0 points in this section:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|API Design|jvuorinen|| 
-|API Design|jruntti||
-|API Design|vahonen||  
+|API Design|jvuorinen|16| 
+|API Design|jruntti|16|
+|API Design|vahonen|16|  
