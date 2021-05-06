@@ -124,7 +124,7 @@ You can get a maximum of 2.5 points after completing this section.
 |Task       |/api/projects/{project}/phases/{phase}/tasks/{task}/|Specific task of a project|
 |Phase	|/api/projects/{project}/phase/|Phase of the specific project|
 |Members	|/api/members/|All members|
-|Member	|/api/members/{member}|Member|
+|Member	|/api/members/{member}/|Member|
 |Project members	|/api/projects/{project}/members/|Members of a certain project|
 |Task members	|/api/projects/{project}/phases/{phase}/tasks/{task}/members/|Members of a certain task|
 
@@ -176,9 +176,9 @@ ___
 |Project|x|x|||x|  
 |Tasks|x|||x||  
 |Task|x|x|||x| 
-|Phase|x||x|||  
+|Phase|x|x||||  
 |Members|x|||x||
-|Member|x||x||x|
+|Member|x|x|||x|
 |Project members|x|||x|x|
 |Task members|x|||x|x|
 
@@ -220,7 +220,7 @@ Phase [GET]
 - gets phase of a certain project
 - gets link relation to changing the phase of the project
 
-Phase [PATCH]
+Phase [PUT]
 - changes the phase of a certain project
 
 Members [GET]
@@ -235,7 +235,7 @@ Members [POST]
 Member[GET]
 - gets a certain member
 
-Member[PATCH]
+Member[PUT]
 - edits a certain member
 
 Member [DELETE]
