@@ -154,11 +154,11 @@ You can get a maximum of 1.5 points in this section:
 ---
 Design of the clients front page
 
-[[https://github.com/jruntti20/PWP_jm/blob/master/images_folder/GUI_Design1.PNG|alt=Front page]]
+[[https://github.com/jruntti20/PWP_jm/blob/master/images_folder/GUI_design1.PNG|alt=Front page]]
 
 Design of the clients project editing page
 
-[[https://github.com/jruntti20/PWP_jm/blob/master/images_folder/GUI_Design2.PNG|alt=PRoject editin page]]
+[[https://github.com/jruntti20/PWP_jm/blob/master/images_folder/GUI_design2.PNG|alt=Project editing page]]
 
 ### Screen workflow
 
