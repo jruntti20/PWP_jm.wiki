@@ -298,13 +298,18 @@ Designed client has only two possible screens. From the front page you can acces
 
 ---
 
-:pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
+### Front page of the client software
+
+[[https://github.com/jruntti20/PWP_jm/blob/master/images_folder/image1.PNG|alt=Usecases]]
+
+### Project editing page
+
+[[https://github.com/jruntti20/PWP_jm/blob/master/images_folder/image2.PNG|alt=Usecases]]
+
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Client implementation|Jere Vuorinen|10| 
+|Client design and documentation|Valtteri Ahonen|6| 
+|Client design and documentation|Juha-Matti runtti|6| 
