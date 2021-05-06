@@ -220,9 +220,9 @@ Draw the screen workflow of your client (which are the possible screens that you
 ---
 ### Clients screen flow
 
-[[https://github.com/jruntti20/PWP_jm/blob/master/images_folder/GUI_design3.PNG|alt=Project editing page]]
+[[https://github.com/jruntti20/PWP_jm/blob/master/images_folder/GUI_design4.PNG|alt=Project editing page]]
 
-Designed client has only two possible screens. From the front page you can access to the project editing page by clicking the "Show" -pushbutton.
+Designed client has only two possible screens. From the front page you can access to the project editing page by clicking the "show" -pushbutton. "collection" -pushbutton leads back to the front page.
 
 ## Client implementation
 
