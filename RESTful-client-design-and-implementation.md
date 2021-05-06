@@ -74,7 +74,7 @@ You can get a maximum of 1.0 points in this section:
 </bloquote>
 
 </details>
-
+The application is simple. The user can add more projects and members, and edit the details of the project as it goes on. The projects can be easily seen on the application and every details is shown to the user. The user can manage their project, add more members to it or delete members or even the whole project. The status of the project can be changed to match the current status of the ongoing project.
 ---
 
 ### Functional requirements
