@@ -117,7 +117,28 @@ You can get a maximum of 2.0 points in this section:
 [[https://github.com/jruntti20/PWP_jm/blob/master/images_folder/usecasediagram.PNG|alt=Usecases]]
 
 
-:pencil2: *Write here your text*
+The usecase diagram above has four kind of actors that can use the client software.
+
+**Usecases for the clients administrator:**
+* Add member to the API database (POST)
+* Edit members information in the database (PUT)
+* Delete member from the database (DELETE)
+
+**Usecases for a project manager of a certain project:**
+* View all members in the database (GET)
+* Create a new project (POST)
+* Edit a project (PUT)
+* Delete project (DELETE)
+* Edit phase of a project (PUT)
+* Assign a project manager (PUT)
+
+**Usecases for a member in a certain project:**
+* View a projects information (GET)
+* View members assigned to a project (GET)
+
+**Usecases for a customer of the project:**
+* View the phase of a project (GET)
+
 
 
 
