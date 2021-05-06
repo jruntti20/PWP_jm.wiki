@@ -109,9 +109,10 @@ You can get a maximum of 2.0 points in this section:
 </bloquote>
 
 </details>
-
 ---
+###Usecase diagram
 
+[[https://github.com/jruntti20/PWP_jm/blob/master/images_folder/usecasediagram.PNG|alt=Usecases]]
 
 
 :pencil2: *Write here your text*
