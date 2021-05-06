@@ -213,8 +213,6 @@ Make sincere comments about the course. How this course could be improved? What 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Analysis and reflection|Jere Vuorinen|1| 
+|Analysis and reflection|Valtteri Ahonen|1| 
+|Analysis and reflection|Juha-Matti runtti|1| 
