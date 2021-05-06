@@ -74,10 +74,22 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 ---
 
+Ideal project management software allows project management and project members an easy
+access to projects overview. This means that large amount of information of the project
+needs to be handled by the API and then summarised by the client software. Early designs of
+the API included much more resources than the implemented software. For example management
+of the cost, schedule and resources was left out from the final API.
 
+**Features to add to the API in the future:**
+* resource planning
+* cost management of the project
+* more accurate scheduling of the project
+* projects overview in a collective timeline
 
-:pencil2: *Write here your text*
-
+**Improvements for the client software:**
+* More agile GUI
+* Easier way to update project phase
+* Overview of the project categorized by the phase
 
 
 ## Lessons learnt
