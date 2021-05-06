@@ -110,6 +110,7 @@ You can get a maximum of 2.0 points in this section:
 
 </details>
 ---
+
 ###Usecase diagram
 
 [[https://github.com/jruntti20/PWP_jm/blob/master/images_folder/usecasediagram.PNG|alt=Usecases]]
