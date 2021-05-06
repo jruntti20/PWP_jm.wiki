@@ -195,7 +195,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Add your diagrams here*
+[[https://github.com/jruntti20/PWP_jm/blob/master/images_folder/GUI_design3.PNG|alt=Project editing page]]
 
 ## Client implementation
 
