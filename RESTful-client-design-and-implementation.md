@@ -304,11 +304,11 @@ Designed client has only two possible screens. From the front page you can acces
 
 ### Project editing page
 
-[[https://github.com/jruntti20/PWP_jm/blob/master/images_folder/image4.PNG|alt=Project edit]]
+[[https://github.com/jruntti20/PWP_jm/blob/master/images_folder/image3.PNG|alt=Project edit]]
 
 ### Phase editing page
 
-[[https://github.com/jruntti20/PWP_jm/blob/master/images_folder/image5.PNG|alt=Phase editing]]
+[[https://github.com/jruntti20/PWP_jm/blob/master/images_folder/image4.PNG|alt=Phase editing]]
 
 
 ## Resources allocation
